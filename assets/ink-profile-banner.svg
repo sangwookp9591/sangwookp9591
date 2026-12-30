@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="368" viewBox="0 0 1200 368" role="img" aria-labelledby="title desc">
+<title id="title">Sangwook Park — AI and software engineer</title>
+<desc id="desc">Black-and-white editorial banner with halftone dots, angular manga panel and sparkling glasses motif.</desc>
+<defs>
+  <pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.45" fill="#171717"/></pattern>
+  <pattern id="whiteDots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.15" fill="#ffffff"/></pattern>
+  <clipPath id="panel"><rect x="12" y="12" width="1176" height="344"/></clipPath>
+</defs>
+<rect width="1200" height="368" fill="#fafafa"/>
+<g clip-path="url(#panel)">
+ <path d="M850 12H1188V356H730Z" fill="#101010"/>
+ <path d="M830 12H850L730 356H710Z" fill="url(#dots)"/>
+ <g fill="none" stroke="#fff" stroke-width="1.1" opacity=".35">
+  <path d="M1188 12 1034 124M1188 51 1050 136M1188 85 1060 146M1188 111 1070 155M1188 284 1067 224M1188 319 1054 239M1188 355 1034 249M755 355 940 238M776 355 948 249M810 355 962 255"/>
+ </g>
+ <circle cx="992" cy="180" r="120" fill="url(#whiteDots)" opacity=".4"/>
+ <circle cx="992" cy="180" r="106" fill="#101010" stroke="#ddd" stroke-width="1.4"/>
+ <circle cx="992" cy="180" r="98" fill="none" stroke="#555" stroke-width="1"/>
+ <!-- Abstract ink-and-glass motif -->
+ <g transform="rotate(-9 992 180)" fill="none" stroke="#fff" stroke-width="8" stroke-linejoin="round">
+  <path d="M884 150Q920 139 964 152L960 192Q951 210 925 208Q897 207 890 182Z"/>
+  <path d="M1005 152Q1048 139 1090 150L1084 182Q1076 207 1050 208Q1022 210 1011 192Z"/>
+  <path d="M964 161Q984 150 1005 161M884 151 875 147M1090 151 1099 147"/>
+ </g>
+ <g fill="#fff">
+  <path d="M953 118Q955 161 985 164Q955 167 953 208Q950 168 917 164Q950 161 953 118Z"/>
+  <path d="M1051 129Q1053 172 1081 175Q1053 178 1051 218Q1048 178 1018 175Q1048 172 1051 129Z"/>
+ </g>
+ <path d="M44 39H682" stroke="#111" stroke-width="1"/>
+ <text x="44" y="66" font-family="monospace" font-size="15" letter-spacing="4" fill="#333">SW_AI_NG / DEVELOPER</text>
+ <text x="40" y="150" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="70" letter-spacing="-3" fill="#111">SANGWOOK</text>
+ <text x="40" y="235" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="94" letter-spacing="-5" fill="#111">PARK.</text>
+ <path d="M44 258H677" stroke="#111" stroke-width="3"/>
+ <text x="44" y="296" font-family="monospace" font-size="19" font-weight="bold" letter-spacing="1" fill="#111">AI AGENTS / DEVELOPER TOOLS</text>
+ <text x="44" y="327" font-family="monospace" font-size="15" letter-spacing=".6" fill="#444">BUILD FIRST. LEARN BY DOING.</text>
+ <path d="M694 12H729L629 39H594Z" fill="#111"/>
+</g>
+<rect x="12" y="12" width="1176" height="344" fill="none" stroke="#111" stroke-width="3"/>
+</svg>
