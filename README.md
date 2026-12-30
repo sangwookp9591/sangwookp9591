@@ -12,60 +12,34 @@
 
 ---
 
-## Open source
+## [Iron Plugin](https://github.com/sangwookp9591/iron-plugin)
 
-AI 개발 도구와 에이전트의 작업 방식을 개선하는 공개 프로젝트입니다.
+게임을 만들고, 작업에 맞는 AI 모델을 고르고, 한국어 문장을 다듬는 스킬 세 가지를 한 번에 설치합니다.
 
-<table>
-  <tr>
-    <td colspan="2">
-      <strong><a href="https://github.com/sangwookp9591/aing-plugins">aing-plugins</a></strong>
-      <p>Claude Code를 위한 스킬과 인터페이스 모드 마켓플레이스.</p>
-      <code>PLUGIN MARKETPLACE</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/sangwookp9591/model-routing">model-routing</a></strong>
-      <p>작업의 단계와 예산에 맞춰 AI 모델과 effort를 선택하는 에이전트 스킬.</p>
-      <code>AGENT SKILL</code>
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/sangwookp9591/korean-unslop">korean-unslop</a></strong>
-      <p>한국어 글의 AI 문체를 걷어내고 문서의 흐름을 점검하는 플러그인.</p>
-      <code>WRITING TOOL</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/sangwookp9591/claude-code-mods">claude-code-mods</a></strong>
-      <p>Claude Code 인터페이스를 확장하는 모드와 개발 템플릿.</p>
-      <code>DEVELOPER EXPERIENCE</code>
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/sangwookp9591/your-call">your-call</a></strong>
-      <p>AI와 협업할 때 사람이 내린 결정과 이유를 기록하는 도구.</p>
-      <code>DECISION LEDGER</code>
-    </td>
-  </tr>
-</table>
+| 스킬 | 사용 예시 |
+| --- | --- |
+| [game-studio](https://github.com/sangwookp9591/iron-plugin/tree/main/skills/game-studio) | Godot 설원 레이싱 예제를 실행하고 코스 난이도 조절하기 |
+| [model-routing](https://github.com/sangwookp9591/iron-plugin/tree/main/skills/model-routing) | 구독 한도 안에서 조사·구현·검증에 쓸 모델 고르기 |
+| [korean-unslop](https://github.com/sangwookp9591/iron-plugin/tree/main/skills/korean-unslop) | 보고서 제목은 짧게, 메일 본문은 자연스럽게 다듬기 |
 
-## Lab
+**설치 가이드**　[Codex](https://github.com/sangwookp9591/iron-plugin#codex-cli) · [Claude Code](https://github.com/sangwookp9591/iron-plugin#claude-code) · [Claude Desktop](https://github.com/sangwookp9591/iron-plugin#claude-desktop) · [Antigravity](https://github.com/sangwookp9591/iron-plugin#google-antigravity-cli-agy)
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/sangwookp9591/kaisa">kaisa</a></strong>
-      <p>테스트와 독립 리뷰를 거쳐 코딩 에이전트의 결과를 검증하는 컨트롤 플레인.</p>
-      <code>AGENT ENGINEERING</code>
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/sangwookp9591/wasm-bottleneck">wasm-bottleneck</a></strong>
-      <p>측정으로 병목을 찾고 필요한 부분만 Rust/WASM으로 교체하는 실험.</p>
-      <code>PERFORMANCE</code>
-    </td>
-  </tr>
-</table>
+## Developer tools
+
+**[jihwi](https://github.com/sangwookp9591/jihwi)**  
+구독 중인 코딩 에이전트에 일을 나눠 맡기고 결과를 한곳에서 검토하는 macOS 앱입니다.
+
+**[claude-code-mods](https://github.com/sangwookp9591/claude-code-mods)**  
+Claude Code에 작업 대시보드와 도구 호출에 반응하는 ASCII 수족관을 추가합니다.
+
+**[your-call](https://github.com/sangwookp9591/your-call)**  
+AI와 나눈 대화에서 어떤 선택지를 골랐는지 기록합니다. 결정 이유는 사람이 직접 씁니다.
+
+**[kaisa](https://github.com/sangwookp9591/kaisa)**  
+코딩 에이전트의 변경 사항을 테스트하고 별도 리뷰를 거쳐 검토할 결과를 추립니다.
+
+**[wasm-bottleneck](https://github.com/sangwookp9591/wasm-bottleneck)**  
+실행 시간을 측정해 병목을 찾고, Rust와 WebAssembly로 바꿨을 때의 효과를 검증합니다.
 
 ## Toolkit
 
