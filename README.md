@@ -1,60 +1,82 @@
 <div align="center">
 
-<a href="https://ai-ng.co.kr"><img src="./assets/header.svg" width="100%" alt="Sangwook Park — 즉흥적으로 떠올린 아이디어를 바로 구현하는 걸 좋아합니다." /></a>
+<img src="./assets/ink-profile-banner.svg" width="100%" alt="Sangwook Park — AI agents and developer tools. Build first. Learn by doing." />
 
-<br>
+**즉흥적으로 떠오른 아이디어를 직접 만들고, 실험하며 배웁니다.**
 
-<a href="https://ai-ng.co.kr"><img src="https://img.shields.io/badge/Website-ai--ng.co.kr-4A90B8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-<a href="https://www.youtube.com/@ai-ng-tech"><img src="https://img.shields.io/badge/YouTube-@ai--ng--tech-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-<a href="mailto:sangwookp9591@gmail.com"><img src="https://img.shields.io/badge/Email-contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://ai-ng.co.kr">WEBSITE</a> &nbsp; / &nbsp;
+<a href="https://www.youtube.com/@ai-ng-tech">YOUTUBE</a> &nbsp; / &nbsp;
+<a href="mailto:sangwookp9591@gmail.com">CONTACT</a>
 
 </div>
 
-<br>
+---
 
-## <img src="./assets/mascot-code.png" width="34" align="top" /> Public
+## Open source
 
-<p align="center">
-  <a href="https://github.com/sangwookp9591/korean-unslop"><img src="./assets/card-korean-unslop.svg" width="49%" alt="korean-unslop" /></a>
-  <a href="https://github.com/sangwookp9591/model-routing"><img src="./assets/card-model-routing.svg" width="49%" alt="model-routing" /></a>
-  <a href="https://github.com/sangwookp9591/claude-code-mods"><img src="./assets/card-claude-code-mods.svg" width="49%" alt="claude-code-mods" /></a>
-  <a href="https://github.com/sangwookp9591/your-call"><img src="./assets/card-your-call.svg" width="49%" alt="your-call" /></a>
-</p>
+AI 개발 도구와 에이전트의 작업 방식을 개선하는 공개 프로젝트입니다.
 
-## <img src="./assets/mascot-think.png" width="34" align="top" /> Lab
+<table>
+  <tr>
+    <td colspan="2">
+      <strong><a href="https://github.com/sangwookp9591/aing-plugins">aing-plugins</a></strong>
+      <p>Claude Code를 위한 스킬과 인터페이스 모드 마켓플레이스.</p>
+      <code>PLUGIN MARKETPLACE</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/sangwookp9591/model-routing">model-routing</a></strong>
+      <p>작업의 단계와 예산에 맞춰 AI 모델과 effort를 선택하는 에이전트 스킬.</p>
+      <code>AGENT SKILL</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/sangwookp9591/korean-unslop">korean-unslop</a></strong>
+      <p>한국어 글의 AI 문체를 걷어내고 문서의 흐름을 점검하는 플러그인.</p>
+      <code>WRITING TOOL</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/sangwookp9591/claude-code-mods">claude-code-mods</a></strong>
+      <p>Claude Code 인터페이스를 확장하는 모드와 개발 템플릿.</p>
+      <code>DEVELOPER EXPERIENCE</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/sangwookp9591/your-call">your-call</a></strong>
+      <p>AI와 협업할 때 사람이 내린 결정과 이유를 기록하는 도구.</p>
+      <code>DECISION LEDGER</code>
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-  <a href="https://github.com/sangwookp9591/wasm-bottleneck"><img src="./assets/card-wasm-bottleneck.svg" width="49%" alt="wasm-bottleneck" /></a>
-  <a href="https://github.com/sangwookp9591/kaisa"><img src="./assets/card-kaisa.svg" width="49%" alt="kaisa" /></a>
-</p>
+## Lab
 
-## <img src="./assets/mascot-wink.png" width="34" align="top" /> 사용한 언어
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/sangwookp9591/kaisa">kaisa</a></strong>
+      <p>테스트와 독립 리뷰를 거쳐 코딩 에이전트의 결과를 검증하는 컨트롤 플레인.</p>
+      <code>AGENT ENGINEERING</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/sangwookp9591/wasm-bottleneck">wasm-bottleneck</a></strong>
+      <p>측정으로 병목을 찾고 필요한 부분만 Rust/WASM으로 교체하는 실험.</p>
+      <code>PERFORMANCE</code>
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React_·_JSX-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=webassembly&logoColor=white" alt="WebAssembly" />
-</p>
+## Toolkit
 
-## <img src="./assets/mascot-wave.png" width="34" align="top" /> git history
+`TypeScript` &nbsp; `React` &nbsp; `JavaScript` &nbsp; `Python` &nbsp; `Rust` &nbsp; `WebAssembly`
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sangwookp9591/sangwookp9591/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sangwookp9591/sangwookp9591/output/pacman-contribution-graph.svg">
-  <img alt="커밋 기록을 먹는 팩맨" src="https://raw.githubusercontent.com/sangwookp9591/sangwookp9591/output/pacman-contribution-graph.svg" width="100%">
-</picture>
-
-<br>
+---
 
 <div align="center">
 
-<img src="./assets/mascot-wink2.png" width="110" alt="mascot" />
-
 **함께 만들 게 있다면 편하게 연락 주세요.**
 
-<img src="./assets/footer-wave.svg" width="100%" alt="" />
+<a href="mailto:sangwookp9591@gmail.com">sangwookp9591@gmail.com</a>
 
 </div>
